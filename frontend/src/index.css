@@ -1,0 +1,17 @@
+:root {
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #171a21;
+  background: #f5f6f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
